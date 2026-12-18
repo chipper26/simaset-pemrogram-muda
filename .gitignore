@@ -1,0 +1,3 @@
+# Ignore local InfinityFree deployment script containing hosting credentials
+deploy_simaset_infinityfree.php
+_live_koneksi.tmp.php

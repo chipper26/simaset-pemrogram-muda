@@ -10,6 +10,7 @@
 | **Program Studi** | S1 Sistem Informasi — Universitas IPWIJA |
 | **Skema Sertifikasi** | Pemrogram Muda (SKKNI No. 282 Tahun 2016 — Bidang Software Development Subbidang Pemrograman) |
 | **Repository** | https://github.com/chipper26/simaset-pemrogram-muda |
+| **Live Demo (Online)** | http://simaset-ujikom.rf.gd |
 
 ---
 
